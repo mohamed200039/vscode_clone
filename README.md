@@ -1,75 +1,35 @@
-# React + TypeScript + Vite
+# 💻 React Code Viewer (VS Code UI Clone)
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A modern, interactive File Explorer and Code Viewer interface built with React, TypeScript, and Redux.
 
-Currently, two official plugins are available:
+🔗 **[Live Demo: Click here to see it in action!](https://vscode-clone.vercel.app/)**
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## 🚀 Features
 
-## React Compiler
+- **Dynamic Tab Management:** Open, switch, and close files seamlessly.
+- **State Management:** Fully controlled state using Redux Toolkit to track opened files and active tabs.
+- **Custom Context Menu:** A custom right-click dropdown menu (Click Outside pattern implemented).
+- **Syntax Highlighting:** Automatic code highlighting based on file extensions.
+- **Dynamic File Icons:** Renders specific icons for different file types (React, TS, JS, HTML, CSS, etc.) and folders.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## 🛠️ Tech Stack
 
-## Expanding the ESLint configuration
+- **Framework:** React (Vite)
+- **Language:** TypeScript
+- **State Management:** Redux Toolkit
+- **Styling:** Tailwind CSS
+- **Code Highlighting:** react-syntax-highlighter
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+## 💡 Why this project?
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+This project was built to demonstrate advanced Front-End architectural patterns, specifically handling complex state management, building dynamic UI components, preventing memory leaks, and managing DOM events efficiently.
 
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
+## ⚙️ Run Locally
 
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+Clone the project and install dependencies:
 
-```
-
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
-
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
-
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-
+```bash
+git clone [https://github.com/mohamed200039/vscode_clone](https://github.com/mohamed200039/vscode_clone)
+yarn install
+yarn run dev
 ```
